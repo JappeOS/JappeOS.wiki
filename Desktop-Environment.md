@@ -1,6 +1,6 @@
 The JappeOS Desktop Environment is designed to provide a sleek, modern user experience tailored for performance and accessibility. Built using Dart and Flutter, it takes advantage of modern development technologies to deliver a polished and responsive interface.
 
-![Screenshot of the desktop environment at its current state (fall 2024)](https://github.com/JappeOS/JappeOS/blob/dev/Images/desktop_image1.png)
+[[https://github.com/JappeOS/JappeOS/blob/dev/Images/desktop_image1.png|alt=Screenshot of the desktop environment at its current state (fall 2024)]]
 
 # Key Features
 ## Floating Window Manager
