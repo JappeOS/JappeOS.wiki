@@ -22,7 +22,7 @@ This page will give you an idea of the current state of the project.
 - [X] GitHub workflows for building apps and system packages (jappeos-workflows)
 - [X] Prepare to release first development build
 - [X] Release first development build
-- [ ] Windows app launcher
+- [ ] **Windows app launcher**
 - [ ] Improve compositor rendering system for better multimonitor and multi-GPU support
 - [ ] Integrate polkit to jappeos_core
 - [ ] Session locking (jappeos_desktop, jappeos_core)
