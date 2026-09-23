@@ -1,6 +1,6 @@
 Welcome to the roadmap!
 
-This roadmap shows what features are currently implemented, in progress, or done!
+This roadmap shows what features are currently implemented, in progress, or done.
 This page will give you an idea of the current state of the project.
 
 - [X] UI library (shadcn_flutter)
